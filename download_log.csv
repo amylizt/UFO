@@ -1,0 +1,13 @@
+Timestamp,Title,Status,Details
+2026-05-09 17:31:00.929159,65_HS1-834228961_62-HQ-83894_Section_10,FAILED,"Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator(""embed[type=\""application/pdf\""], iframe[src*=\""blob\""]"") to be visible
+"
+2026-05-09 17:31:18.425149,65_HS1-834228961_62-HQ-83894_Section_2,FAILED,"Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator(""embed[type=\""application/pdf\""], iframe[src*=\""blob\""]"") to be visible
+"
+2026-05-09 17:31:31.504151,65_HS1-834228961_62-HQ-83894_Section_3,FAILED,"Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(""embed[type=\""application/pdf\""], iframe[src*=\""blob\""]"") to be visible
+"
